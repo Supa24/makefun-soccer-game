@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turf Clash 5v5 — Arcade Soccer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <header id="scoreboard">
+    <div class="team team-home"><span class="kit-dot kit-home"></span>CRIMSON FC</div>
+    <div id="score" class="score">0 – 0</div>
+    <div class="team team-away">AZURE UNITED<span class="kit-dot kit-away"></span></div>
+    <div id="clock" class="clock">00:00</div>
+    <div id="half" class="half">1ST HALF</div>
+    <div id="stamina-wrap" title="Stamina of the controlled player">
+      <span class="stamina-label">STA</span>
+      <div class="stamina-track"><div id="stamina-fill"></div></div>
+    </div>
+    <div id="power-wrap" title="Shot power">
+      <span class="stamina-label">PWR</span>
+      <div class="stamina-track"><div id="power-fill"></div></div>
+    </div>
+  </header>
+  <canvas id="pitch" width="1240" height="660"></canvas>
+  <footer id="hint">WASD / Arrows move &nbsp;·&nbsp; Mouse aims &nbsp;·&nbsp; J / Click pass &nbsp;·&nbsp; K hold-release shoot &nbsp;·&nbsp; L through ball &nbsp;·&nbsp; Space switch player &nbsp;·&nbsp; Shift sprint &nbsp;·&nbsp; C slide tackle &nbsp;·&nbsp; P pause</footer>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
